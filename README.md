@@ -4,7 +4,7 @@ I study computer science at San Antonio College and I’m looking for software e
 
 ## What I’m building
 
-**SessionLab** is a Node.js and Playwright project that explores how browser sessions get counted. A question behind it is how much a visitor count can change when someone simply resizes their browser.
+**[SessionLab](https://github.com/LuisD2121/sessionlab)** is a Node.js and Playwright project that explores how browser sessions get counted. A question behind it is how much a visitor count can change when someone simply resizes their browser.
 
 The scheduler limits how many sessions run at once. Each session gets an isolated browser context, and the CLI saves a JSON summary so I can compare runs.
 
